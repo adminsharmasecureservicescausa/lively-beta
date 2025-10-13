@@ -7,6 +7,9 @@ This repository contains early/beta releases of Lively Wallpaper.
 Updates will be very frequent and sometimes buggy.
 
 ## How to switch to beta channel
+Settings -> System -> Join the Beta release.
+
+OR
 
 Download the latest [release](https://github.com/rocksdanister/lively-beta/releases) from this repository and run the installer (no need to uninstall your existing regular Lively if present.)
 
